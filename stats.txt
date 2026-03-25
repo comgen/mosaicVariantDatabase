@@ -1,0 +1,8 @@
+Number of lines in targetIntervals.bed
+     170 targetIntervals.bed
+Compute the total length of all regions in targetIntervals.bed
+539
+Compute the total length of all regions in slop file
+879
+Number of unique genes
+      37 uniqueGenes.txt
